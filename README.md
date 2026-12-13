@@ -5,8 +5,8 @@
 # Timeline
 
 **A fast, free media player, screen recorder and streaming app for Windows.**<br/>
-Seek previews, frame-accurate trimming, one-key clips, going live on Twitch, YouTube and Kick, and watching together in sync.<br/>
-<sub>New in 2.0: rebuilt to be tiny (a 5 MB download) and light, using 2-3x less memory.</sub>
+Seek previews, frame-accurate trimming, one-key clips, scenes with your webcam, going live on Twitch, YouTube and Kick, and watching together in sync.<br/>
+<sub>New in 2.3: webcams in scenes, transitions, microphone filters, Crop and Join. Still tiny: a 7 MB download.</sub>
 
 [![Latest release](https://img.shields.io/github/v/release/LAAGU/Timeline-For-Windows?label=latest&color=0099ff&style=flat-square)](../../releases/latest)
 [![Installer downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Ftimeline.softwaretrinkets.com%2Fapi%2Fbadge%2Fdownloads&style=flat-square)](../../releases)
@@ -24,7 +24,7 @@ Seek previews, frame-accurate trimming, one-key clips, going live on Twitch, You
   <img src="assets/screenshots/player-dark.webp" alt="Timeline playing a video, with the file list on the right" width="100%" />
 </picture>
 
-[Lighter in 2.0](#-lighter-in-20) · [Player](#-player) · [Recorder](#-recorder) · [Streaming](#-streaming) · [Watch together](#-watch-together) · [Shortcuts](#-keyboard-shortcuts) · [Privacy](#-privacy) · [FAQ](#-faq)
+[Lighter in 2.0](#-lighter-in-20) · [Player](#-player) · [Recorder](#-recorder) · [Scenes](#-scenes) · [Streaming](#-streaming) · [Watch together](#-watch-together) · [Shortcuts](#-keyboard-shortcuts) · [Privacy](#-privacy) · [FAQ](#-faq)
 
 </div>
 
@@ -34,17 +34,20 @@ Seek previews, frame-accurate trimming, one-key clips, going live on Twitch, You
 
 |  |  |  |
 |---|---|---|
-| 🖼️ **Seek previews**<br/><sub>Hover the timeline to see that moment before you jump.</sub> | ✂️ **Frame-accurate trimming**<br/><sub>Cut the start and end, save a new file. No editor needed.</sub> | ⚡ **One-key clips**<br/><sub>Always keeps the last seconds ready. <kbd>Alt</kbd>+<kbd>F10</kbd> saves them.</sub> |
-| 🔴 **GPU screen recording**<br/><sub>NVIDIA, AMD and Intel encoders: H.264, H.265 and AV1.</sub> | 👥 **Watch together**<br/><sub>A 6-digit code, synced playback and chat. No upload.</sub> | 🪶 **Tiny and light**<br/><sub>A 5 MB download. 2-3x less memory than 1.x.</sub> |
+| 🖼️ **Seek previews**<br/><sub>Hover the timeline to see that moment before you jump.</sub> | ✂️ **Trim, crop and join**<br/><sub>Frame-accurate trims, any crop shape, clips joined into one. No editor needed.</sub> | ⚡ **One-key clips**<br/><sub>Always keeps the last seconds ready. <kbd>Alt</kbd>+<kbd>F10</kbd> saves them.</sub> |
+| 🔴 **GPU screen recording**<br/><sub>NVIDIA, AMD and Intel encoders: H.264, H.265 and AV1.</sub> | 👥 **Watch together**<br/><sub>A 6-digit code, synced playback and chat. No upload.</sub> | 🪶 **Tiny and light**<br/><sub>A 7 MB download. 2-3x less memory than 1.x.</sub> |
 | 📊 **Best settings for my PC**<br/><sub>Recorder settings picked for your graphics card and screen.</sub> | 🎮 **Game benchmark**<br/><sub>Your game's exact FPS, what Timeline costs it, and why frames drop.</sub> | 🆓 **Free**<br/><sub>No account, no ads, nothing else to install.</sub> |
 | 📺 **Streams and free TV**<br/><sub>Any video or stream link, or thousands of free channels.</sub> | 💬 **Captions online**<br/><sub>Find captions for the video you're watching. No account needed.</sub> | 🎨 **Caption style**<br/><sub>Your colour, size, font, outline and background.</sub> |
 | 📡 **Go live**<br/><sub>Stream to Twitch, YouTube, Kick or any RTMP server, on your graphics card.</sub> | 🔀 **Multistream**<br/><sub>One stream to several services at once, encoded only once.</sub> | 🔑 **Sign in, no keys**<br/><sub>Sign in with Twitch or YouTube and set your title right in Timeline.</sub> |
+| 🎥 **Scenes**<br/><sub>Your webcam, text, images, alerts and web pages on top of your capture.</sub> | 🎚️ **Microphone filters**<br/><sub>Noise suppression and a noise gate, with Hear myself to check them.</sub> | 🌀 **Transitions**<br/><sub>Fade, swipe, slide, luma wipe, stinger or track matte between scenes.</sub> |
 
 ---
 
 ## 🪶 Lighter in 2.0
 
 Timeline 2.0 is rebuilt on a much lighter base (Tauri and Rust instead of Electron and ffmpeg). Everything is still here; it just takes far less from your PC. Updating from 1.x is automatic and keeps your settings.
+
+The numbers below were measured on 2.0. Today, with scenes, cameras and the rest of 2.1-2.3, Timeline 2.3.5 is **about 7 MB** to download and **about 23 MB** installed.
 
 |  | 1.4.4 (Electron + ffmpeg) | **2.0 (Tauri)** |
 |---|---|---|
@@ -115,19 +118,28 @@ Timeline 2.0 is rebuilt on a much lighter base (Tauri and Rust instead of Electr
     <td width="50%"><img src="assets/screenshots/seek-preview.webp" alt="A preview picture above the seek bar" /><br/><sub><b>Seek previews:</b> hover the timeline for a picture of that moment.</sub></td>
     <td width="50%"><img src="assets/screenshots/trim.webp" alt="The trim bar with two handles and the Save trim panel" /><br/><sub><b>Trimming:</b> drag the handles, name the file, Save trim.</sub></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/crop.webp" alt="The Crop tool: a 9:16 frame over the video, with the shapes Free, Original, 16:9, 9:16, 1:1, 4:3 and 4:5" /><br/><sub><b>Crop:</b> any shape, or 16:9, 9:16, 1:1, 4:3 and 4:5.</sub></td>
+    <td width="50%"><img src="assets/screenshots/join.webp" alt="The Join tool: three clips in order, with their total length and a Fast copy badge" /><br/><sub><b>Join:</b> clips one after another in a new file, with no quality loss when they match.</sub></td>
+  </tr>
 </table>
 
 - **Plays what you have:** MP4, MKV, WebM, AVI, MOV, M4V and WMV, recordings from OBS and camcorders (TS, M2TS, MTS) and DVD video (VOB, MPG), plus MP3, WAV, OGG, AAC, M4A, FLAC, Opus and WEBA. Files the player can't show directly (old codecs like DivX / Xvid or MPEG-2, broken recordings) are repackaged or converted on the fly, **Dolby Digital (AC-3)** sound included, which Windows 11 no longer decodes. When a file really can't play (a codec Windows has no decoder for), Timeline tells you why.
 - **Seek previews:** 20 pictures per video, made in the background (they can be switched off).
-- **Frame-accurate trimming** with a Save trim panel and a progress bar. The original file is never changed.
+- **Edit tools** in the player's settings, each opening beside the video. The original file is never changed:
+  - **Trim** frame-accurately (or Fast trim without re-encoding), or keep just the sound as M4A, MP3 or WAV.
+  - **Crop** to any shape, or to 16:9, 9:16, 1:1, 4:3 or 4:5.
+  - **Join** up to 50 videos or audio files into one: matching files with no quality loss, others converted to match the first.
+  - **Cut out** as many parts as you like by dragging over them on the timeline; the rest is joined.
+  - **Picture** (brightness, contrast, saturation, colour, zoom, turn, mirror, fades), **this frame** as a full-size picture, and **GIF** with a size estimate.
 - **Playback speed** from 0.1x to 16x, **frame stepping**, jump to 10%…100% with the number keys, fullscreen, and **picture-in-picture** in a small window that stays on top.
 - **Captions** (SRT and VTT) with a delay setting, **found online** for the video you're watching (from OpenSubtitles, in your languages, no account needed), and your own **caption style**: colour, size, font, outline, shadow and background.
 - **Streams and free TV:** paste any video or stream link (MP4, HLS `.m3u8` and more), or browse thousands of free channels by country, category or language, each with a green / yellow / red dot showing how fast its server answers. Old broadcast channels (MPEG-2, HEVC, Dolby sound) are converted on your graphics card and play a few seconds behind live without stopping; a **sound sync** setting fixes channels whose sound is off.
 - **Compress** a video to a target size with your graphics card's encoder (NVIDIA, AMD, Intel) or Windows' own, and **upload** it to Gofile to get a link.
 - **Ambient mode:** a soft glow of the video's colours behind the player.
-- **File list** with thumbnails, filters and sorting. Open files from Explorer, or make Timeline your default player.
+- **File list** with thumbnails, filters and sorting; rename or delete files from its menu. Open files from Explorer, or make Timeline your default player.
 - **Themes:** Dark, Light, or follow Windows, your own accent colour and interface size.
-- **Glass controls** (optional): the player's controls on liquid glass made from the video itself, with gently moving mist if you like. The picture is never changed, and the glass only draws while the controls show.
+- **Glass controls** (optional): the player's controls on liquid glass made from the video itself, in TV mode too, with gently moving mist and a **Glass blur** slider. The picture is never changed, and the glass only draws while the controls show.
 
 <details>
 <summary><b>See the player settings</b></summary>
@@ -141,17 +153,20 @@ Timeline 2.0 is rebuilt on a much lighter base (Tauri and Rust instead of Electr
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/recorder.webp" alt="The Recorder tab with Go live beside Record and the Streaming settings button above its video settings" /><br/><sub><b>Your settings:</b> display or one window, resolution, fps, encoder, bitrate. <b>Go live</b> sits beside Record.</sub></td>
+    <td width="50%"><img src="assets/screenshots/recorder.webp" alt="The Recorder tab: a preview of a sea cliff with a title and an alert on it, the audio mixer beside it, and Scenes, Sources and Controls under it" /><br/><sub><b>The Recorder:</b> the preview, the mixer beside it, and Scenes, Sources and Controls (Record, Go live, Save clip) under it.</sub></td>
     <td width="50%"><img src="assets/screenshots/recorder-clips.webp" alt="The Clips tab with clip lengths from 15 seconds to 5 minutes" /><br/><sub><b>Clipping:</b> choose how far back a clip goes.</sub></td>
   </tr>
 </table>
 
 - **Record** a whole display, one window, or any fullscreen window, encoded on your graphics card (NVIDIA, AMD or Intel: H.264, H.265 and AV1 where the card supports them), or with Windows' own H.264 encoder on the CPU. Captured frames stay on the graphics card all the way to the file.
 - **Clipping (replay buffer):** turn on **Clipping** and Timeline keeps the last 15 seconds to 5 minutes on disk (or any length from 5 s to 10 min). <kbd>Alt</kbd>+<kbd>F10</kbd> saves a clip instantly, without re-encoding. Recording and clipping can run at the same time.
-- **Audio:** desktop sound, your microphone, or both, mixed or on separate tracks. When you capture one window, it can record just that program's sound.
+- **Recording presets:** save your settings, what each scene captures included, and switch with one click from the preview's bar. On a weaker PC, the **Performance**, **Low** and **Lowest** profiles are one click away.
+- **Follows your window:** one window is followed when its title changes, and records black while it's closed, never your desktop. **Automatic** capture switches to the other method by itself if one stops working, even mid-recording.
+- **Audio:** desktop sound, your microphone, or only the programs you pick (your game and Discord, say), mixed or on separate tracks. The **audio mixer** beside the preview has a meter, volume and mute for every sound, and each can have its own **mute hotkey**.
+- **Microphone:** **noise suppression** and a **noise gate**, with **Hear myself** to check them (off until you turn them on), and **push-to-talk** with up to three keys. Sound changes apply at once, even while recording or live.
 - **Your settings:** resolution, frame rate, bitrate in Kbps (constant or variable), encoder and quality preset, and **MKV** (survives crashes) or **MP4**.
-- **Runs from the tray** with the window closed, can start with Windows and start clipping by itself.
-- **Safe:** crash recovery for unfinished recordings, a disk-space guard, and automatic resume after a lock screen or sleep.
+- **Runs from the tray** with the window closed, can start with Windows and start clipping by itself, and can move to the tray by itself when unused.
+- **Safe:** crash recovery for unfinished recordings, a disk-space guard, automatic resume after a lock screen or sleep, and a switch to a working encoder if your graphics card's encoder stops working.
 - **Pop-up notifications** with buttons (*Open clip*, *Show in folder*) and their own sound, shown over borderless and windowed games.
 - **Live preview** of what is being recorded, and Timeline's own CPU, memory and GPU use.
 
@@ -160,6 +175,21 @@ Timeline 2.0 is rebuilt on a much lighter base (Tauri and Rust instead of Electr
 <br/>
 <img src="assets/screenshots/recorder-audio.webp" alt="The Audio tab: desktop audio, microphone, tracks and quality" />
 </details>
+
+### 🎥 Scenes
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/scene-map.webp" alt="The Scene map: four scenes joined by arrows, each arrow labelled with its transition" /><br/><sub><b>Scene map:</b> a transition for each pair of scenes.</sub></td>
+    <td width="50%"><img src="assets/screenshots/mic-filters.webp" alt="Microphone filters: a level meter, noise suppression, noise gate and Hear myself" /><br/><sub><b>Microphone filters:</b> noise suppression, a noise gate and Hear myself.</sub></td>
+  </tr>
+</table>
+
+- **Scenes:** make several, each with its own capture and sound, and switch between them while you record, clip or stream, with a click or each scene's own hotkey.
+- **Sources on top of your capture:** **cameras** (webcams, capture cards and virtual cameras, several at once), **web pages** (alerts, chat and widgets), **text** in any font on your PC or one you import, **images**, **colours**, **video and music files**, and **audio capture** of one program (Windows 11, or Windows 10 build 20348 and later).
+- **Arrange them in the preview:** drag to move, pull the handles to resize, hold <kbd>Alt</kbd> to crop, and turn with the round handle.
+- **Hidden from viewers:** a source marked this way (notes, a chat you read) shows only in your preview, never in recordings, clips or the stream.
+- **Transitions:** Cut, Fade, Fade to colour, Swipe, Slide, Luma wipe, Stinger and Track matte. The **Scene map** sets one for each pair of scenes.
 
 ### 📊 Performance tab
 
@@ -170,8 +200,8 @@ Timeline 2.0 is rebuilt on a much lighter base (Tauri and Rust instead of Electr
   </tr>
 </table>
 
-- **Best settings for my PC** looks at your graphics card, screen, CPU and memory, and suggests the encoder, preset, frame rate, resolution and bitrate that record well without slowing your games, each with the reason.
-- **Benchmark:** start it (or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> in game), play, and stop. Timeline reads your game's exact frame times (Windows asks once for administrator rights), measures what Timeline itself used, and explains every drop: Timeline, a busy CPU or GPU, or the game itself. Graphs show **what else was running** on your PC (CPU, graphics card, memory and disk per app) and your PC's limits; click a drop to see exactly what ran at that moment. That part stays on your PC and is never sent. Copy the results as text, open them as a graph, or send them to the developer with a note.
+- **Best settings for my PC** looks at your graphics card, screen, CPU and memory, and suggests the encoder, preset, frame rate, resolution and bitrate that record well without slowing your games, each with the reason. If your PC struggles, pick a profile: **Performance** (720p 30 fps), **Low** (540p 30 fps) or **Lowest** (480p 24 fps).
+- **Benchmark:** start it (or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> in game), play, and stop. Timeline reads your game's exact frame times (Windows asks once for administrator rights), measures what Timeline itself used, and explains every drop: Timeline, a busy CPU or GPU, or the game itself. Each drop names its likely cause (CPU full, a driver stall, disk loading, power saving or heat, graphics memory) with a tip, and the causes are ranked. Graphs show **what else was running** on your PC (CPU, graphics card, memory and disk per app) and your PC's limits; click a drop to see exactly what ran at that moment. That part stays on your PC and is never sent. Copy the results as text, open them as a graph, or send them to the developer with a note.
 
 <details>
 <summary><b>See the benchmark graph</b></summary>
@@ -191,11 +221,11 @@ Timeline 2.0 is rebuilt on a much lighter base (Tauri and Rust instead of Electr
 </table>
 
 - **Go live** on **Twitch**, **YouTube**, **Kick** or any **RTMP / RTMPS** server with one click beside Record, or <kbd>Alt</kbd>+<kbd>F8</kbd> from anywhere. The stream is encoded on your graphics card like your recordings; when its settings match your recording's, one encode feeds both.
-- **Sign in with Twitch or YouTube** instead of copying a stream key. Set your Twitch title, category, tags and language, or your YouTube broadcast's title, description, privacy and latency, in Timeline: they're sent when you go live. Twitch has a **test stream** that viewers don't see; on YouTube, pick *Private* to try it out.
+- **Sign in with Twitch or YouTube** instead of copying a stream key, and keep several accounts and your own RTMP servers to pick from. Set your Twitch title, category, tags and language, or your YouTube broadcast's title, description, privacy, category, latency and **thumbnail**, in Timeline: they're sent when you go live. The calendar button next to Go live lists your **scheduled YouTube broadcasts**, and can schedule or delete them. Twitch has a **test stream** that viewers don't see; on YouTube, pick *Private* to try it out.
 - **Multistream:** send the same stream to several services at once (for example Twitch, YouTube and Kick). Your PC encodes it once; each service gets its own connection, so if one has trouble, the others keep going.
 - **Settings that fit each platform:** bitrate, keyframes, size and frame rate follow each platform's published limits (the strictest one when you multistream), with a plain warning before anything would get your stream cut. *I know what I'm doing* unlocks them.
-- **Change what you capture while live:** pick another window or display and the stream switches at once, without restarting. Sound, microphone and volumes change live too.
-- **Live status** beside Record: time live, upload speed, dropped frames and a health dot, per service when you multistream. A lost connection reconnects by itself.
+- **Your scenes go live:** switch scenes with a transition, or pick another window or display, without restarting. Sound, the microphone and push-to-talk change live too.
+- **Live status:** time live, upload speed, dropped frames and a health dot, per service when you multistream; speed and drops also sit in the Controls box's title. A lost connection reconnects by itself.
 - Everything lives on its own **Streaming** page in Settings, one click from the top of the recorder's **Video** tab.
 
 <details>
@@ -253,8 +283,8 @@ Every shortcut can be changed in Settings. Recorder shortcuts can also be a **si
 ## 📦 Download
 
 1. Get the installer from the **[latest release](../../releases/latest)** (or the [website](https://timeline.softwaretrinkets.com)).
-2. Run it. That's all: everything Timeline needs is in the 5 MB installer.
-3. Timeline updates itself from GitHub releases, and shows what's new after each update. On 1.x? It moves to 2.0 by itself and keeps your settings.
+2. Run it. That's all: everything Timeline needs is in the 7 MB installer (about 23 MB installed).
+3. Timeline updates itself from GitHub releases, and shows what's new after each update. On 1.x? It moves to 2.x by itself and keeps your settings.
 
 **Requires** Windows 10 or 11.
 
@@ -275,9 +305,11 @@ Timeline can share **anonymous usage data** to find bugs and decide what to impr
 
 **Captions online:** a search sends only the video's file name and a fingerprint to OpenSubtitles, never the video, and only when you press *Search*. **Streams** play straight from the channel's own server.
 
-**Streaming:** stream keys and Twitch / YouTube sign-ins are kept encrypted on your PC for your Windows account, and never written to logs or problem reports. Timeline talks to Twitch and YouTube only for what you ask (your key, title and broadcast).
+**Streaming:** your scene (what you capture, plus any cameras, web pages and other sources not hidden from viewers) goes only to the services you picked, while you're live. Stream keys and Twitch / YouTube sign-ins are kept encrypted on your PC for your Windows account, and never written to logs or problem reports. Timeline talks to Twitch and YouTube only for what you ask (your key, title and category, and your YouTube broadcasts with their thumbnail and schedule).
 
-**Problem reports and benchmarks** are sent to the developer only when you press *Send* (Settings → Logs, Recorder → Performance), with file names, paths and e-mail addresses removed first.
+**Problem reports and benchmarks** are sent to the developer only when you press *Send* (Settings → Logs, Recorder → Performance), with file names, paths and e-mail addresses removed first. If Timeline crashed or froze, the next start prepares a report there; it is still sent only when you press *Send*.
+
+**Notices:** the short notices shown in the title bar are fetched when Timeline opens and about every 15 minutes.
 
 ---
 
@@ -289,6 +321,11 @@ Step-by-step guides for every feature are on the website:
 - [Record your screen with GPU encoding](https://timeline.softwaretrinkets.com/blog/record-your-screen-on-windows-with-gpu-encoding)
 - [Watch videos together with friends](https://timeline.softwaretrinkets.com/blog/watch-videos-together-with-friends-on-windows)
 - [Trim a video frame-accurately](https://timeline.softwaretrinkets.com/blog/trim-a-video-on-windows-frame-accurately)
+- [Add your webcam, text and alerts with scenes](https://timeline.softwaretrinkets.com/blog/add-a-webcam-text-and-alerts-with-scenes)
+- [Noise suppression and a noise gate for your microphone](https://timeline.softwaretrinkets.com/blog/noise-suppression-and-noise-gate-for-your-microphone)
+- [Crop and join videos](https://timeline.softwaretrinkets.com/blog/crop-and-join-videos-on-windows)
+- [Schedule YouTube live broadcasts and set a thumbnail](https://timeline.softwaretrinkets.com/blog/schedule-youtube-live-broadcasts-and-set-a-thumbnail)
+- [What's new in 2.3](https://timeline.softwaretrinkets.com/blog/timeline-2-3-scenes-cameras-transitions-and-presets)
 - [Every feature, in one page](https://timeline.softwaretrinkets.com/blog/timeline-features-complete-guide)
 
 ---
@@ -317,6 +354,18 @@ By default in a <code>Timeline</code> folder inside your Videos folder. You can 
 <summary><b>A recorder hotkey does nothing.</b></summary>
 <br/>
 Another program (often a GPU overlay, which can use <kbd>Alt</kbd>+<kbd>F10</kbd>) owns the key. Timeline shows a warning; pick a new key in the Recorder's <b>Keys</b> tab.
+</details>
+
+<details>
+<summary><b>Can I add my webcam or overlays?</b></summary>
+<br/>
+Yes. Add a <b>Camera</b> source to a scene for a webcam, capture card or virtual camera, and <b>Browser</b>, <b>Text</b>, <b>Image</b> or <b>Media</b> sources for alerts, titles and pictures. Sources marked <b>Hidden from viewers</b> show only in your preview.
+</details>
+
+<details>
+<summary><b>Can Timeline remove background noise from my mic?</b></summary>
+<br/>
+Yes. Choose <b>Filters…</b> in the Mic strip's menu in the audio mixer (or the filter button on the Microphone card in the Audio tab) and turn on <b>Noise suppression</b> and the <b>Noise gate</b>. <b>Hear myself</b> lets you listen to the result.
 </details>
 
 <details>
