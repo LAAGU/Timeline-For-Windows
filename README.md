@@ -124,6 +124,9 @@ The numbers below were measured on 2.0. Today, with everything added since, Time
     <td width="50%"><img src="assets/screenshots/crop.webp" alt="The Crop tool: a 9:16 frame over the video, with the shapes Free, Original, 16:9, 9:16, 1:1, 4:3 and 4:5" /><br/><sub><b>Crop:</b> any shape, or 16:9, 9:16, 1:1, 4:3 and 4:5.</sub></td>
     <td width="50%"><img src="assets/screenshots/join.webp" alt="The Join tool: three clips in order, with their total length and a Fast copy badge" /><br/><sub><b>Join:</b> clips one after another in a new file, with no quality loss when they match.</sub></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/screenshots/youtube-upload.webp" alt="Upload to YouTube in the Compress and upload row: the account, title, who can watch and made for kids, beside the playing video" width="50%" /><br/><sub><b>Upload to YouTube:</b> pick the account, the title and who can watch, right beside the video.</sub></td>
+  </tr>
 </table>
 
 - **Plays what you have:** MP4, MKV, WebM, AVI, MOV, M4V and WMV, recordings from OBS and camcorders (TS, M2TS, MTS) and DVD video (VOB, MPG), plus MP3, WAV, OGG, AAC, M4A, FLAC, Opus and WEBA.
@@ -165,6 +168,13 @@ The numbers below were measured on 2.0. Today, with everything added since, Time
 ---
 
 ## 🌄 Gallery and pictures
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/gallery.webp" alt="The Gallery tab: videos and pictures from two folders, grouped by day, with search and filters in a bar at the bottom" /><br/><sub><b>Gallery:</b> your videos and pictures by day, with search and filters at the bottom.</sub></td>
+    <td width="50%"><img src="assets/screenshots/picture-viewer.webp" alt="The picture viewer showing a waterfall, with the filmstrip and the zoom, turn, copy and folder buttons under it" /><br/><sub><b>Picture viewer:</b> zoom, turn and a filmstrip, with a soft light in the picture's colours.</sub></td>
+  </tr>
+</table>
 
 - **Gallery:** a tab with your videos and pictures in one place, by day. It shows what is in your recent folders, Timeline's recording, clip and snapshot folders, and Windows' Videos and Pictures folders. Open folders inside it, **search**, filter by **format** and **size**, sort, and **delete** (to the Recycle Bin, or for good after a question).
 - **Picture viewer:** JPG, PNG, GIF, WebP, AVIF, HEIC, JPEG XL, TIFF, SVG, camera RAW, Photoshop PSD and more (HEIC, JPEG XL and RAW need a free Microsoft Store extension on some PCs). **Zoom**, **turn** the view, step through the folder with a **filmstrip**, and an **ambient light** in the picture's colours. Your picture files are only read, never changed.
