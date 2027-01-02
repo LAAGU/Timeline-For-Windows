@@ -24,7 +24,7 @@ Seek previews, frame-accurate trimming, one-key clips, scenes with your webcam, 
   <img src="assets/screenshots/player-dark.webp" alt="Timeline playing a video, with the file list on the right" width="100%" />
 </picture>
 
-[Lighter in 2.0](#-lighter-in-20) · [Player](#-player) · [Recorder](#-recorder) · [Scenes](#-scenes) · [Performance](#-performance-tab) · [Streaming](#-streaming) · [Watch together](#-watch-together) · [Shortcuts](#-keyboard-shortcuts) · [Privacy](#-privacy) · [FAQ](#-faq)
+[Lighter in 2.0](#-lighter-in-20) · [Player](#-player) · [Recorder](#-recorder) · [Scenes](#-scenes) · [Performance](#-performance-tab) · [Streaming](#-streaming) · [Watch together](#-watch-together) · [Coming next](#-coming-in-the-next-update) · [Shortcuts](#-keyboard-shortcuts) · [Privacy](#-privacy) · [FAQ](#-faq)
 
 </div>
 
@@ -292,6 +292,19 @@ One window with **General, Player, Recorder, Streaming, Cache, Logs** and **Abou
 
 ---
 
+## 🔜 Coming in the next update
+
+These are built, but they are **not in today's download**. They arrive with the next update.
+
+- **Gallery:** a tab with your videos and pictures in one place, by day. It shows what is in your recent folders, Timeline's recording, clip and snapshot folders, and Windows' Videos and Pictures folders. Open folders inside it, **search**, filter by **format** and **size**, sort, and **delete** (to the Recycle Bin, or for good after a question).
+- **Picture viewer:** JPG, PNG, GIF, WebP, AVIF, HEIC, JPEG XL, TIFF, SVG, camera RAW, Photoshop PSD and more (HEIC, JPEG XL and RAW need a free Microsoft Store extension on some PCs). **Zoom**, **turn** the view, step through the folder with a **filmstrip**, and an **ambient light** in the picture's colours. Your picture files are only read, never changed.
+- **Upload to YouTube:** in the Upload section, with the YouTube account you sign in with for streaming. Set the title, who can watch (Private unless you change it) and whether it's made for kids; description, tags, category, **thumbnail** and **schedule** are optional. **Pause and resume**, also after a restart. The video goes straight from your PC to YouTube. YouTube allows custom thumbnails on verified channels only.
+- **Recent folders** behind the **Open** button, or recent files too if you choose, with Explorer below.
+- **Open pictures from Windows:** you can pick Timeline in Windows as the app that opens pictures. It never takes them over by itself.
+- The **Player** tab is renamed **Media**, now that it opens pictures too.
+
+---
+
 ## ⚡ Keyboard shortcuts
 
 Every shortcut can be changed in Settings. Recorder shortcuts can also be a **single key** (<kbd>F1</kbd> to <kbd>F24</kbd>, <kbd>Insert</kbd>, <kbd>Home</kbd>, <kbd>Page Up</kbd> …), and the key keeps working in your game or browser too.
@@ -415,12 +428,6 @@ To read your game's exact frame times, Timeline uses Windows' own frame tracing 
 <summary><b>A video plays without sound or says it can't be played.</b></summary>
 <br/>
 Timeline plays most formats, Dolby Digital, DTS and ProRes included. For old films it asks whether to play now or make a copy. A few formats can't be played, like <b>Dolby TrueHD</b> sound: Timeline then says which one, so you know it isn't your file that's broken.
-</details>
-
-<details>
-<summary><b>Google says "Google hasn't verified this app" when I sign in with YouTube.</b></summary>
-<br/>
-That's expected for now: Timeline's YouTube sign-in hasn't been through Google's review yet. Choose <b>Advanced</b>, then continue to Timeline. You can also paste your stream key from YouTube Studio instead of signing in.
 </details>
 
 <details>
