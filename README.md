@@ -6,7 +6,7 @@
 
 **A fast, free media player, screen recorder and streaming app for Windows.**<br/>
 Seek previews, frame-accurate trimming, one-key clips, scenes with your webcam, going live on Twitch, YouTube and Kick, and watching together in sync.<br/>
-<sub>New up to 2.8: ProRes and DTS playback, audio tracks, several captures in one scene, 10-bit and constant quality, stream delay, and four looks. Still tiny: an 8 MB download.</sub>
+<sub>New: a Gallery, a picture viewer and upload to YouTube. Also ProRes and DTS playback, audio tracks, several captures in one scene, 10-bit and constant quality, stream delay, and four looks. Still tiny: an 8 MB download.</sub>
 
 [![Latest release](https://img.shields.io/github/v/release/LAAGU/Timeline-For-Windows?label=latest&color=0099ff&style=flat-square)](../../releases/latest)
 [![Installer downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Ftimeline.softwaretrinkets.com%2Fapi%2Fbadge%2Fdownloads&style=flat-square)](../../releases)
@@ -24,7 +24,7 @@ Seek previews, frame-accurate trimming, one-key clips, scenes with your webcam, 
   <img src="assets/screenshots/player-dark.webp" alt="Timeline playing a video, with the file list on the right" width="100%" />
 </picture>
 
-[Lighter in 2.0](#-lighter-in-20) · [Player](#-player) · [Recorder](#-recorder) · [Scenes](#-scenes) · [Performance](#-performance-tab) · [Streaming](#-streaming) · [Watch together](#-watch-together) · [Coming next](#-coming-in-the-next-update) · [Shortcuts](#-keyboard-shortcuts) · [Privacy](#-privacy) · [FAQ](#-faq)
+[Lighter in 2.0](#-lighter-in-20) · [Player](#-player) · [Gallery](#-gallery-and-pictures) · [Recorder](#-recorder) · [Scenes](#-scenes) · [Performance](#-performance-tab) · [Streaming](#-streaming) · [Watch together](#-watch-together) · [Shortcuts](#-keyboard-shortcuts) · [Privacy](#-privacy) · [FAQ](#-faq)
 
 </div>
 
@@ -40,6 +40,7 @@ Seek previews, frame-accurate trimming, one-key clips, scenes with your webcam, 
 | 📺 **Streams and free TV**<br/><sub>Any video or stream link, or thousands of free channels.</sub> | 💬 **Captions online**<br/><sub>Find captions for the video you're watching. No account needed.</sub> | 🎨 **Caption style**<br/><sub>Your colour, size, font, outline and background.</sub> |
 | 📡 **Go live**<br/><sub>Stream to Twitch, YouTube, Kick or any RTMP server, on your graphics card.</sub> | 🔀 **Multistream**<br/><sub>One stream to several services at once, encoded only once.</sub> | 🔑 **Sign in, no keys**<br/><sub>Sign in with Twitch or YouTube and set your title right in Timeline.</sub> |
 | 🎥 **Scenes**<br/><sub>Up to four screens or windows at once, with your webcam, text, alerts and playlists on top.</sub> | 🎚️ **Microphone filters**<br/><sub>Noise suppression and a noise gate, with Hear myself to check them.</sub> | 🌀 **Transitions**<br/><sub>Fade, swipe, slide, luma wipe, stinger or track matte between scenes.</sub> |
+| 🗂️ **Gallery and pictures**<br/><sub>Videos and pictures by day, and a viewer for JPG to camera RAW and PSD.</sub> | ⬆️ **Upload to YouTube**<br/><sub>Title, thumbnail and schedule, from inside Timeline. Pause and resume.</sub> | 🕘 **Recent, one click away**<br/><sub>The Open button offers what you opened lately.</sub> |
 | 🎞️ **Plays ProRes, DTS and old films**<br/><sub>No codec pack. Old DivX films start at once with Play now.</sub> | 🗣️ **Audio and subtitle tracks**<br/><sub>Switch a film's language with one key; Timeline remembers it.</sub> | 🪟 **Four looks and liquid glass**<br/><sub>Sharp, Tidy, Soft or Classic, dark or light, with your own accent colour.</sub> |
 
 ---
@@ -129,7 +130,7 @@ The numbers below were measured on 2.0. Today, with everything added since, Time
 - **ProRes** from DaVinci Resolve, Final Cut and cameras plays with Timeline's own decoder: exact seeking, nothing written to disk.
 - **Dolby Digital** (AC-3 and E-AC-3) and **DTS** sound up to 5.1 play without a codec pack. DTS-HD plays through its standard DTS sound.
 - **Old films** (DivX, Xvid, WMV, MPEG-2): Timeline asks first. **Play now** converts while you watch and saves nothing; **Make playable copy** keeps a copy, which you can pause, resume or cancel. When a file really can't play, Timeline tells you why.
-- **Audio and subtitle tracks:** pick the language in the player's settings, or press <kbd>B</kbd> for the next one. Each film remembers your pick, and your preferred languages are set once in Settings → Player.
+- **Audio and subtitle tracks:** pick the language in the player's settings, or press <kbd>B</kbd> for the next one. Each film remembers your pick, and your preferred languages are set once in Settings → Media.
 - **Seek previews:** 20 pictures per video, made in the background (they can be switched off), for AV1 and VP9 too, even without Microsoft's extensions.
 - **Edit tools** in the player's settings, each opening beside the video. The original file is never changed:
   - **Trim** frame-accurately (or Fast trim without re-encoding) as the original format, MP4, MKV or MOV, or keep just the sound as M4A, MP3 or WAV.
@@ -140,9 +141,11 @@ The numbers below were measured on 2.0. Today, with everything added since, Time
 - **Playback speed** from 0.1x to 16x, **frame stepping**, jump to 10%…100% with the number keys, fullscreen, and **picture-in-picture** in a small window that stays on top.
 - **Captions** (SRT and VTT) with a delay setting, **found online** for the video you're watching (from OpenSubtitles, in your languages, no account needed), and your own **caption style**: colour, size, font, outline, shadow and background.
 - **Streams and free TV:** paste any video or stream link (MP4, HLS `.m3u8` and more), or browse thousands of free channels by country, category or language, each with a green / yellow / red dot showing how fast its server answers. Old broadcast channels (MPEG-2, HEVC, Dolby sound) are converted on your graphics card and play a few seconds behind live without stopping; a **sound sync** setting fixes channels whose sound is off.
-- **Compress** a video to a target size with your graphics card's encoder (NVIDIA, AMD, Intel) or Windows' own, and **upload** it to Gofile to get a link.
+- **Compress** a video to a target size with your graphics card's encoder (NVIDIA, AMD, Intel) or Windows' own, and **upload** it to Gofile to get a link, or to YouTube.
+- **Upload to YouTube:** in the Upload section, with the YouTube account you sign in with for streaming. Set the title, who can watch (Private unless you change it) and whether it's made for kids; description, tags, category, **thumbnail** and **schedule** are optional. **Pause and resume**, also after a restart. YouTube allows custom thumbnails on verified channels only.
 - **Ambient mode:** a soft glow of the video's colours behind the player.
 - **File list** with thumbnails, filters and sorting; rename or delete files from its menu. Open files from Explorer, or make Timeline your default player.
+- **Recent folders** behind the **Open** button, or recent files too if you choose, with Explorer below.
 - **Four looks:** Sharp, Tidy, Soft and Classic, each in dark or light (or following Windows), with your own corners, spacing, accent colour and interface size.
 - **Glass controls:** the player's controls are liquid glass that bends the video at its edges and catches the light. Pick *Subtle*, *Liquid* or *Frosted*, tune it yourself, or turn it off. The picture is never changed.
 
@@ -158,6 +161,14 @@ The numbers below were measured on 2.0. Today, with everything added since, Time
 <br/>
 <img src="assets/screenshots/player-settings.webp" alt="The player settings on liquid glass: auto play, ambient mode, playback speed, edit and advanced" />
 </details>
+
+---
+
+## 🌄 Gallery and pictures
+
+- **Gallery:** a tab with your videos and pictures in one place, by day. It shows what is in your recent folders, Timeline's recording, clip and snapshot folders, and Windows' Videos and Pictures folders. Open folders inside it, **search**, filter by **format** and **size**, sort, and **delete** (to the Recycle Bin, or for good after a question).
+- **Picture viewer:** JPG, PNG, GIF, WebP, AVIF, HEIC, JPEG XL, TIFF, SVG, camera RAW, Photoshop PSD and more (HEIC, JPEG XL and RAW need a free Microsoft Store extension on some PCs). **Zoom**, **turn** the view, step through the folder with a **filmstrip**, and an **ambient light** in the picture's colours. Your picture files are only read, never changed.
+- **Open pictures from Windows:** you can pick Timeline in Windows as the app that opens pictures. It never takes them over by itself.
 
 ---
 
@@ -280,7 +291,7 @@ The numbers below were measured on 2.0. Today, with everything added since, Time
 
 <img src="assets/screenshots/settings.webp" alt="The Settings window on its General page, with the four looks" />
 
-One window with **General, Player, Recorder, Streaming, Cache, Logs** and **About**: the look, start-up and closing behaviour, notifications, the default player, every hotkey, a **cache manager** that shows what Timeline stores and clears it, readable logs for bug reports (and a button to send a problem report to the developer), and the release notes.
+One window with **General, Media, Recorder, Streaming, Cache, Logs** and **About**: the look, start-up and closing behaviour, notifications, the default player, every hotkey, a **cache manager** that shows what Timeline stores and clears it, readable logs for bug reports (and a button to send a problem report to the developer), and the release notes.
 
 **Go back a version:** if an update doesn't suit you, Settings → About can go back to the version before it, and return to the latest whenever you like.
 
@@ -289,19 +300,6 @@ One window with **General, Player, Recorder, Streaming, Cache, Logs** and **Abou
 <br/>
 <img src="assets/screenshots/looks.webp" alt="Timeline's four looks: Classic, Tidy, Soft and Sharp" />
 </details>
-
----
-
-## 🔜 Coming in the next update
-
-These are built, but they are **not in today's download**. They arrive with the next update.
-
-- **Gallery:** a tab with your videos and pictures in one place, by day. It shows what is in your recent folders, Timeline's recording, clip and snapshot folders, and Windows' Videos and Pictures folders. Open folders inside it, **search**, filter by **format** and **size**, sort, and **delete** (to the Recycle Bin, or for good after a question).
-- **Picture viewer:** JPG, PNG, GIF, WebP, AVIF, HEIC, JPEG XL, TIFF, SVG, camera RAW, Photoshop PSD and more (HEIC, JPEG XL and RAW need a free Microsoft Store extension on some PCs). **Zoom**, **turn** the view, step through the folder with a **filmstrip**, and an **ambient light** in the picture's colours. Your picture files are only read, never changed.
-- **Upload to YouTube:** in the Upload section, with the YouTube account you sign in with for streaming. Set the title, who can watch (Private unless you change it) and whether it's made for kids; description, tags, category, **thumbnail** and **schedule** are optional. **Pause and resume**, also after a restart. The video goes straight from your PC to YouTube. YouTube allows custom thumbnails on verified channels only.
-- **Recent folders** behind the **Open** button, or recent files too if you choose, with Explorer below.
-- **Open pictures from Windows:** you can pick Timeline in Windows as the app that opens pictures. It never takes them over by itself.
-- The **Player** tab is renamed **Media**, now that it opens pictures too.
 
 ---
 
@@ -318,7 +316,7 @@ Every shortcut can be changed in Settings. Recorder shortcuts can also be a **si
 | <kbd>1</kbd> … <kbd>9</kbd>, <kbd>0</kbd> | Jump to 10% … 100% | <kbd>Alt</kbd>+<kbd>F8</kbd> | Go live / end the stream |
 | <kbd>M</kbd> · <kbd>F</kbd> · <kbd>Shift</kbd>+<kbd>P</kbd> | Mute · Fullscreen · Picture-in-picture | | |
 | <kbd>D</kbd> · <kbd>A</kbd> | Next · Previous file | **Anywhere in Timeline** | |
-| <kbd>B</kbd> · <kbd>C</kbd> | Next audio track · Captions | <kbd>Ctrl</kbd>+<kbd>1</kbd> · <kbd>Ctrl</kbd>+<kbd>2</kbd> | Player · Recorder |
+| <kbd>B</kbd> · <kbd>C</kbd> | Next audio track · Captions | <kbd>Ctrl</kbd>+<kbd>G</kbd> · <kbd>Ctrl</kbd>+<kbd>1</kbd> · <kbd>Ctrl</kbd>+<kbd>2</kbd> | Gallery · Media · Recorder |
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | Player settings | | |
 
 ---
@@ -345,6 +343,8 @@ Timeline can share **anonymous usage data** to find bugs and decide what to impr
 | Time zone and language | File names, folders or anything you play or record |
 | How often features are used (counts only) | Web addresses or e-mail addresses |
 | Grouped error messages, with file paths removed | |
+
+**Upload to YouTube:** only when you press *Upload to YouTube*, the video you picked and the details you filled in go straight from your PC to YouTube, with your own sign-in.
 
 **Captions online:** a search sends only the video's file name and a fingerprint to OpenSubtitles, never the video, and only when you press *Search*. **Streams** play straight from the channel's own server.
 
